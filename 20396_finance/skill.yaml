@@ -1,6 +1,0 @@
-name: "20396_finance"
-title: "20396 Finance Muse"
-description: "Text-only finance research notes for Muse: sourced market news summaries, historical series reading, primary filing reading, historical rule review, return-series review, digital-asset history notes and a multi-role research discussion with counter-evidence. Use for reading, comparing and summarising public finance material with sources and dates. Not for predictions or personalised financial advice."
-category: "Work and knowledge"
-include_in_prompt: true
-version: "v0.1.0-beta2"

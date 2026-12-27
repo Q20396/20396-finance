@@ -1,25 +1,25 @@
-# Pick one group / 按用途装一组
+# Pick one reading group / 按用途选一组
 
 20396 Finance · 20396-FINANCE-FP-20261227-F7
 
-Install one group, use it a week, then add. 先装一组用一周，再补。
+Read one group for a week, then add notes only if needed. 先读一组用一周，再按需要补。
 
 ## 1+2 — Daily market glance / 每天看几分钟市场
 
-Intel desk briefs ~10 items each morning; data pipe answers "show me ten years" when an item deserves a deeper look.
-情报台早上出约 10 条；哪条值得深挖，数据管拉十年行情自己算。
+News desk summarises about 10 sourced items; history desk adds long context when an item deserves a deeper read.
+情报台摘要约 10 条带来源的信息；值得深读时，历史台补长周期背景。
 
-## 4+5 — Skill or luck / 策略是真本事还是运气
+## 4+5 — Skill or luck / 书面规则是本事还是运气
 
-Backtest bench runs the rule over history; health check grades the resulting curve against a benchmark. Neither alone is enough: a backtest without a health check hides drawdown pain, a health check without a backtest grades a curve you cannot reproduce.
-回测台跑历史，体检台对基准打分。缺一不可：没体检的回测藏回撤，没回测的体检评的是复现不了的曲线。
+History review compares the written rule with past data; return review compares the curve with a benchmark. Either one alone can mislead.
+历史复盘把书面规则与过去数据对照；收益复盘把曲线与基准对照。只看一个都容易误判。
 
-## 3+7 — US filings / 美股读原始文件
+## 3+7 — Primary filings / 读原始文件
 
-Filing reader pulls the SEC original; the committee argues over it with sourced numbers and a counter-evidence role.
-原件台拉 SEC 原件，投委会带来源地正反两面吵。
+Filing desk reads the original; the committee weighs evidence and counter-evidence with citations.
+原件台读原文；投委会带引用地权衡证据与反方证据。
 
-## 6 — Crypto only / 只做加密
+## 6 — Digital assets / 数字资产
 
-Crypto lab alone, dry-run first, long enough to include a bad week. No live keys in this playbook.
-只上加密实验室，先 dry-run，跑够久、包含一个坏周。本手册不涉及实盘 key。
+History first, assumptions written down, fees and bias checks stated before any conclusion.
+先看历史，写清假设、费用与偏差检查，再谈结论。

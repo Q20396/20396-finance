@@ -1,0 +1,6 @@
+name: "20396_finance"
+title: "20396 Finance Muse"
+description: "Private research-desk judgement layer for Muse: market intel briefings, historical data pulls, primary SEC filing reading, strategy backtests, return-series health checks, crypto dry-run labs and a multi-role investment committee with sourced numbers and a dedicated counter-evidence role. Install one group at a time; never connect a live trading account by default. Use whenever the user asks about market news, price history, filings, backtesting a strategy, grading returns, or researching a stock/crypto asset. Never for price predictions, personalised investment advice, or placing orders."
+category: "Work and knowledge"
+include_in_prompt: true
+version: "v0.1.0-beta1"

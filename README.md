@@ -23,6 +23,9 @@ A private research-desk judgement layer for Muse: market intel, historical data,
 
 Full notes: `20396_finance/knowledge/seven-stations.md`.
 
+Plus an opt-in wealth-mindset check (`20396_finance/knowledge/wealth-mindset.md`), distilled in our own words from a Diamond Sutra wealth essay: fixation deforms decisions, income follows value created not hours suffered, three traps (life-after-rich, effort-deserves-return, start-when-ready), five written questions before sizing up. Mindset is not alpha and promises no returns.
+另有自愿启用的财富心法自查（`20396_finance/knowledge/wealth-mindset.md`），按《金刚经》财富观长文蒸馏、全自写：执着使决策变形、收入来自价值而非辛苦、三个陷阱、加仓前五问。心法不是超额收益，不承诺回报。
+
 ## Pick one group / 按用途装一组
 
 - Watch the market a few minutes a day → 1 + 2. / 每天看几分钟市场 → 1+2。
@@ -47,9 +50,9 @@ Research only. No price predictions, no personalised investment advice, no live-
 
 ## Copyright notice / 版权声明
 
-This repository distils workflow ideas from public open-source projects (Horizon, AKShare, EdgarTools, backtesting.py, QuantStats, Freqtrade, TradingAgents) in our own words. No third-party code, templates or text are copied — in particular nothing from the AGPL-3.0 (backtesting.py) or GPL-3.0 (Freqtrade) codebases. If you install those tools themselves, their own licences apply. If a rights holder believes anything here infringes, contact us and it will be removed on notice.
+This repository distils workflow ideas from public open-source projects (Horizon, AKShare, EdgarTools, backtesting.py, QuantStats, Freqtrade, TradingAgents) and a user-supplied Diamond Sutra wealth essay, in our own words. No third-party code, templates or text are copied — in particular nothing from the AGPL-3.0 (backtesting.py) or GPL-3.0 (Freqtrade) codebases. If you install those tools themselves, their own licences apply. If a rights holder believes anything here infringes, contact us and it will be removed on notice.
 
-本仓库以自己的话蒸馏公开开源项目（Horizon、AKShare、EdgarTools、backtesting.py、QuantStats、Freqtrade、TradingAgents）的工作流思想，未复制任何第三方代码、模板或文案，尤其未取 AGPL-3.0（backtesting.py）与 GPL-3.0（Freqtrade）的代码。你若安装那些工具本身，适用其各自许可证。如权利人认为侵权，联系后收到通知即删除。
+本仓库以自己的话蒸馏公开开源项目（Horizon、AKShare、EdgarTools、backtesting.py、QuantStats、Freqtrade、TradingAgents）的工作流思想与一篇用户提供的《金刚经》财富观长文，未复制任何第三方代码、模板或文案，尤其未取 AGPL-3.0（backtesting.py）与 GPL-3.0（Freqtrade）的代码。你若安装那些工具本身，适用其各自许可证。如权利人认为侵权，联系后收到通知即删除。
 
 ## Family / 家族
 

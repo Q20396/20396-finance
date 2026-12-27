@@ -63,6 +63,24 @@ Before quoting any backtest result, check and state: lookahead bias (future data
 5. Report with templates/research-report.md: conclusion first, evidence table, risks, what would change the view. Footer: 20396 Finance. / 用 templates/research-report.md 出报告：结论先行、证据表、风险、什么情况会改变看法。页脚水印。
 6. Verify: re-pull one figure in a fresh session and reproduce it before calling the setup done. / 验收：新会话重拉一个数字能复现，才算装好。
 
+## Wealth mindset / 财富心法（2026-12-27）
+
+Opt-in mindset check distilled in our own words from a Diamond Sutra wealth essay the user supplied; full notes in knowledge/wealth-mindset.md. Trigger: user talks about wealth view, scarcity, clinging to an outcome, chasing losses, or asks for a mindset review. Never preach it unprompted.
+自愿启用的心态自查，按用户发来的《金刚经》财富观长文蒸馏、全自写；详见 knowledge/wealth-mindset.md。触发：用户谈财富观、稀缺感、黏住结果、追损扳本，或主动要心法复盘。不主动说教。
+
+- Fixation deforms decisions: wanting a result too hard narrows vision from evidence to wish-defence. Do the work fully, hold the outcome lightly.
+  执着使决策变形：太想要某个结果，视野从证据缩到维护愿望。事做满，结果放轻。
+- Income follows value created and problems solved, not hours suffered or conviction felt. Ask who pays and why before sizing.
+  收入来自创造的价值与解决的问题，不来自熬的时长与信念强度。定仓位前先问谁付钱、为什么付。
+- Three traps: life-after-rich (set risk budget now), effort-deserves-return (effort is not edge), start-when-ready (shrink the first step, paper/smallest size).
+  三个陷阱：有钱再生活（风险预算现在就定）、付出就该有回报（辛苦不是优势）、准备好再开始（缩小第一步，模拟/最小仓）。
+- Before sizing up, averaging down or chasing: run the five written questions in the knowledge file. Craving or fear in the answers = no size increase that day.
+  加仓、摊平、追涨前：书面答知识文件里的五问。答案里有贪求或恐惧，当天不加仓。
+- After a loss, clear the story before the next decision; the old position must not keep trading through you.
+  亏损后先清故事再决策，不让旧仓位借你的手继续交易。
+- Guardrails: mindset is not alpha and promises no returns; never blame others' poverty or losses on mindset; giving never overrides risk budget or fraud checks; "letting go" never cancels stop-losses or due diligence. User says stop, stop.
+  护栏：心法不是超额收益、不承诺回报；不拿心法责备别人的贫穷或亏损；给予不凌驾风险预算与防骗；「放下」不取消止损与尽调。用户说停立刻停。
+
 ## Install gate / 安装门禁
 
 Before installing any skill, library, MCP server or external command: isolate, scan for dangerous patterns (data exfiltration, reading keys, decode-and-execute, destructive deletes, hidden instructions, withdrawal-capable permissions), check the licence (AGPL/GPL code stays out of this skill), list cost, report, wait for owner approval. High risk: stop.
